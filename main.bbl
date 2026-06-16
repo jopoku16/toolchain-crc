@@ -1,0 +1,79 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Angelopoulos and Bates(2021)]{angelopoulos2021gentle}
+Anastasios~N. Angelopoulos and Stephen Bates.
+\newblock A gentle introduction to conformal prediction and distribution-free
+  uncertainty quantification.
+\newblock \emph{arXiv preprint arXiv:2107.07511}, 2021.
+
+\bibitem[Angelopoulos et~al.(2024)Angelopoulos, Bates, Fisch, Lei, and
+  Schuster]{angelopoulos2024conformal}
+Anastasios~N. Angelopoulos, Stephen Bates, Adam Fisch, Lihua Lei, and Tal
+  Schuster.
+\newblock Conformal risk control.
+\newblock \emph{International Conference on Learning Representations}, 2024.
+
+\bibitem[Doula et~al.(2025)Doula, Muehlhaeuser, and
+  Sanchez~Guinea]{doula2025safepath}
+Achref Doula, Max Muehlhaeuser, and Alejandro Sanchez~Guinea.
+\newblock Safepath: Conformal prediction for safe llm-based autonomous
+  navigation.
+\newblock \emph{arXiv preprint arXiv:2505.09427}, 2025.
+
+\bibitem[Howard et~al.(2021)Howard, Ramdas, McAuliffe, and
+  Sekhon]{howard2021timeuniform}
+Steven~R. Howard, Aaditya Ramdas, Jon McAuliffe, and Jasjeet Sekhon.
+\newblock Time-uniform, nonparametric, nonasymptotic confidence sequences.
+\newblock \emph{The Annals of Statistics}, 49\penalty0 (2):\penalty0
+  1055--1080, 2021.
+
+\bibitem[Hultberg et~al.(2026)Hultberg, Zachariah, and
+  Ribeiro]{hultberg2026anytime}
+Bror Hultberg, Dave Zachariah, and Antonio~H. Ribeiro.
+\newblock Anytime-valid conformal risk control.
+\newblock \emph{arXiv preprint arXiv:2602.04364}, 2026.
+
+\bibitem[Khosravi and Huo(2026)]{khosravi2026selective}
+Hamed Khosravi and Xiaoming Huo.
+\newblock Conformal selective acting: Anytime-valid risk control for
+  rlvr-trained llms.
+\newblock \emph{arXiv preprint arXiv:2605.20270}, 2026.
+
+\bibitem[Lewis et~al.(2020)Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal,
+  Kuttler, Lewis, Yih, Rocktaschel, Riedel, and Kiela]{lewis2020retrieval}
+Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir
+  Karpukhin, Naman Goyal, Heinrich Kuttler, Mike Lewis, Wen-tau Yih, Tim
+  Rocktaschel, Sebastian Riedel, and Douwe Kiela.
+\newblock Retrieval-augmented generation for knowledge-intensive nlp tasks.
+\newblock \emph{Advances in Neural Information Processing Systems}, 2020.
+
+\bibitem[Lymperopoulos and Sarathy(2025)]{lymperopoulos2025tools}
+Panagiotis Lymperopoulos and Vasanth Sarathy.
+\newblock Tools in the loop: Quantifying uncertainty of llm question answering
+  systems that use tools.
+\newblock \emph{arXiv preprint arXiv:2505.16113}, 2025.
+
+\bibitem[Rajpurkar et~al.(2016)Rajpurkar, Zhang, Lopyrev, and
+  Liang]{rajpurkar2016squad}
+Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, and Percy Liang.
+\newblock Squad: 100,000+ questions for machine comprehension of text.
+\newblock In \emph{Proceedings of the 2016 Conference on Empirical Methods in
+  Natural Language Processing}, pages 2383--2392, 2016.
+
+\bibitem[Ramdas et~al.(2023)Ramdas, Gr{\"u}nwald, Vovk, and
+  Shafer]{ramdas2023game}
+Aaditya Ramdas, Peter Gr{\"u}nwald, Vladimir Vovk, and Glenn Shafer.
+\newblock Game-theoretic statistics and safe anytime-valid inference.
+\newblock \emph{arXiv preprint arXiv:2210.01948}, 2023.
+
+\bibitem[Vovk et~al.(2005)Vovk, Gammerman, and Shafer]{vovk2005algorithmic}
+Vladimir Vovk, Alexander Gammerman, and Glenn Shafer.
+\newblock \emph{Algorithmic Learning in a Random World}.
+\newblock Springer, 2005.
+
+\end{thebibliography}

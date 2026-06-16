@@ -1,0 +1,38 @@
+Statistics and Computing submission checklist
+
+Journal link:
+https://link.springer.com/journal/11222/submission-guidelines
+
+Manuscript files prepared:
+- main.pdf
+- main.tex
+- main.bbl
+- references.bib
+- figures/
+
+Supporting files prepared:
+- cover_letter_statistics_computing.txt
+- README.md
+- requirements.txt
+- scripts/
+- results/
+- data/
+
+Required manuscript items checked:
+- Title is concise and informative.
+- Authors, affiliations, and emails are on the title page.
+- Abstract is 197 words, within the journal's 150-250 word range.
+- Six indexing keywords are included.
+- Figures and tables are cited in the text and included in the manuscript.
+- References compile and citations are resolved.
+- Statements and Declarations section is included.
+- Funding statement is included.
+- Competing interests statement is included.
+- Data availability statement is included.
+- Code availability statement is included.
+- Author contributions statement is included.
+- AI tools disclosure is included.
+
+Submission note:
+The journal has no submission fee and no publication fee for standard publication.
+Open Access is optional and would require an Article Processing Charge if selected.

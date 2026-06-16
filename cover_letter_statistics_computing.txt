@@ -1,0 +1,21 @@
+Dear Editors,
+
+We are pleased to submit our manuscript, "ToolChain-CRC: Conformal Risk Control for Agentic AI Under Retrieval and Tool-Use Drift", for consideration in Statistics and Computing.
+
+The manuscript develops a conformal risk-control framework for retrieval-augmented and tool-using AI agents. The main idea is to calibrate risk over the whole agent trajectory, rather than only over the final answer. This is important because failures in retrieval, tool calls, and intermediate support can be hidden when only the final response is checked.
+
+The paper contributes a trajectory-level conformal risk-control procedure, drift diagnostics, an effective-sample-size correction, and an anytime escalation rule justified by a supermartingale construction. The experiments include synthetic drift, RAG/tool-use stress tests, public SQuAD-derived retrieval tasks, component ablations, target-risk sensitivity checks, robustness checks, a drift-margin audit, and a live RAG/tool-use agent benchmark with public retrieval and deterministic tools.
+
+We believe the manuscript fits Statistics and Computing because it combines statistical methodology, computational diagnostics, reproducible experiments, and a practical problem arising in modern AI systems.
+
+This work has not been published before and is not under consideration elsewhere. All authors have approved the submission. The authors declare no competing interests.
+
+Sincerely,
+
+Jeffery Opoku
+The University of Texas Rio Grande Valley
+jeffery.opoku01@utrgv.edu
+
+David Banahene
+Florida International University
+abanahene54@gmail.com
