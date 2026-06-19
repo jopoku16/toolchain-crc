@@ -1,0 +1,4 @@
+method,overall_risk,post_drift_risk,intervention_rate
+Final-only CRC,0.095833,0.104286,0.567500
+Trajectory CRC,0.052500,0.012857,0.643333
+ToolChain-CRC,0.042500,0.005714,0.676667

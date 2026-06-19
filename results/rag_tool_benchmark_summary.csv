@@ -1,0 +1,5 @@
+method,overall_risk,post_shift_risk,intervention_rate
+final-only,0.092500,0.104286,0.750833
+prompt-only,0.058333,0.050000,0.791667
+trajectory,0.025833,0.004286,0.812500
+ToolChain,0.020000,0.002857,0.851667
