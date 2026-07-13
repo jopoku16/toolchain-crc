@@ -1,42 +1,16 @@
-# Statistical Paper Four
+# ToolChain-CRC
 
-Workspace for developing the manuscript:
+Code, figures, and manuscript source for:
 
 **ToolChain-CRC: Conformal Risk Control for Agentic AI Under Retrieval and Tool-Use Drift**
 
-## Core Idea
+## Overview
 
 Modern AI systems increasingly act as agents. They retrieve documents, call tools, write code, query APIs, revise answers, and make multi-step decisions. A single final answer can fail because of any step in the chain: bad retrieval, wrong tool output, unsupported synthesis, unsafe action, or overconfident final response.
 
 This paper develops a statistical calibration layer for such systems. The goal is to control risk over the whole agent trajectory, not only over a single prompt-response pair.
 
-## Why This Is Hot
-
-- Agentic AI and retrieval-augmented generation are moving fast in industry and research.
-- Tool-calling systems introduce new uncertainty that ordinary conformal prediction does not directly handle.
-- Long-horizon agents need risk control across sequences of decisions.
-- A method with theory, diagnostics, and reusable code can be cited by AI safety, LLM evaluation, conformal prediction, and RAG papers.
-
-## Planned Files
-
-- `main.tex`: manuscript draft.
-- `references.bib`: bibliography.
-- `project_notes.md`: concept map, math plan, and experiment plan.
-- `scripts/run_first_simulation.py`: first synthetic tool-chain drift simulation.
-- `scripts/run_rag_tool_benchmark.py`: benchmark-style RAG/tool-use stress test.
-- `scripts/run_public_rag_support_experiment.py`: public SQuAD-derived RAG support experiment.
-- `scripts/run_public_baseline_comparison.py`: public SQuAD-derived comparison with confidence, retrieval, final-answer, and trajectory baselines.
-- `scripts/run_agentic_qa_case_study.py`: API-free retrieval-answer-verification agentic QA case study.
-- `scripts/run_multiseed_robustness.py`: 20-seed robustness study for the two main synthetic stress tests.
-- `scripts/run_alpha_sensitivity.py`: target-risk sensitivity and ablation check across several values of alpha.
-- `scripts/run_component_ablation.py`: component ablation for trajectory scoring, local weighting, and effective-sample-size correction.
-- `scripts/run_drift_margin_audit.py`: drift-margin audit estimating the Lipschitz slope and operational drift margin.
-- `scripts/run_live_agent_rag_tool_benchmark.py`: live RAG/tool-use agent benchmark with public SQuAD retrieval and deterministic tools.
-- `scripts/make_architecture_figure.py`: creates the architecture figure.
-- `figures/`: manuscript figures.
-- `results/`: generated result summaries and time series.
-
-## Reproducing The First Result
+## Reproducing results
 
 Install dependencies:
 
@@ -44,7 +18,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Run:
+Run the core simulation:
 
 ```bash
 python scripts/run_first_simulation.py
@@ -162,6 +136,6 @@ This creates:
 - `results/live_agent_rag_tool_benchmark_summary.csv`
 - `results/live_agent_rag_tool_benchmark_timeseries.csv`
 
-## Working Target
+## License
 
-Primary target: JMLR, Annals of Applied Statistics, or a strong ML/statistics journal depending on the final balance between theory and experiments.
+MIT
