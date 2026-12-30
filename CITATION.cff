@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this code or manuscript, please cite this work."
-title: "ToolChain-CRC: Conformal Risk Control for Agentic AI Under Retrieval and Tool-Use Drift"
+message: "If you use this code or the article, please cite this work."
+title: "ToolChain-CRC: What Conformal Risk Control Does and Does Not Guarantee for Whole Agent Runs"
 authors:
   - family-names: Opoku
     given-names: Jeffery
@@ -18,5 +18,4 @@ keywords:
   - retrieval-augmented generation
   - tool use
   - uncertainty quantification
-  - anytime inference
 license: MIT

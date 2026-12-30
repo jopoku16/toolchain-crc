@@ -1,0 +1,81 @@
+domain,agent,signal,auc
+airline,claude-3-7-sonnet,messages,0.621039
+airline,claude-3-7-sonnet,tool calls,0.623330
+airline,claude-3-7-sonnet,repeated calls,0.486359
+airline,claude-3-7-sonnet,state changes,0.678233
+airline,claude-3-7-sonnet,tokens,0.591587
+airline,claude-3-7-sonnet,tool errors,0.514665
+airline,claude-3-7-sonnet,transfer,0.370026
+airline,claude-3-7-sonnet,last length,0.556785
+airline,claude-3-7-sonnet,last apology,0.496001
+airline,claude-3-7-sonnet,last call changes state,0.643783
+airline,gpt-4.1,messages,0.641779
+airline,gpt-4.1,tool calls,0.742452
+airline,gpt-4.1,repeated calls,0.547486
+airline,gpt-4.1,state changes,0.706640
+airline,gpt-4.1,tokens,0.652457
+airline,gpt-4.1,tool errors,0.527083
+airline,gpt-4.1,transfer,0.413337
+airline,gpt-4.1,last length,0.570982
+airline,gpt-4.1,last apology,0.445908
+airline,gpt-4.1,last call changes state,0.619852
+airline,gpt-4.1-mini,messages,0.618385
+airline,gpt-4.1-mini,tool calls,0.762327
+airline,gpt-4.1-mini,repeated calls,0.505326
+airline,gpt-4.1-mini,state changes,0.788399
+airline,gpt-4.1-mini,tokens,0.681498
+airline,gpt-4.1-mini,tool errors,0.565650
+airline,gpt-4.1-mini,transfer,0.331344
+airline,gpt-4.1-mini,last length,0.679613
+airline,gpt-4.1-mini,last apology,0.485736
+airline,gpt-4.1-mini,last call changes state,0.676835
+airline,o4-mini,messages,0.596001
+airline,o4-mini,tool calls,0.601239
+airline,o4-mini,repeated calls,0.507865
+airline,o4-mini,state changes,0.629449
+airline,o4-mini,tokens,0.642299
+airline,o4-mini,tool errors,0.468205
+airline,o4-mini,transfer,0.467698
+airline,o4-mini,last length,0.532651
+airline,o4-mini,last apology,0.487010
+airline,o4-mini,last call changes state,0.580960
+retail,claude-3-7-sonnet,messages,0.558652
+retail,claude-3-7-sonnet,tool calls,0.577678
+retail,claude-3-7-sonnet,repeated calls,0.515059
+retail,claude-3-7-sonnet,state changes,0.608670
+retail,claude-3-7-sonnet,tokens,0.601885
+retail,claude-3-7-sonnet,tool errors,0.577413
+retail,claude-3-7-sonnet,transfer,0.525025
+retail,claude-3-7-sonnet,last length,0.570128
+retail,claude-3-7-sonnet,last apology,0.518948
+retail,claude-3-7-sonnet,last call changes state,0.483916
+retail,gpt-4.1,messages,0.563251
+retail,gpt-4.1,tool calls,0.610468
+retail,gpt-4.1,repeated calls,0.526498
+retail,gpt-4.1,state changes,0.542415
+retail,gpt-4.1,tokens,0.612640
+retail,gpt-4.1,tool errors,0.533082
+retail,gpt-4.1,transfer,0.504158
+retail,gpt-4.1,last length,0.574212
+retail,gpt-4.1,last apology,0.525002
+retail,gpt-4.1,last call changes state,0.479685
+retail,gpt-4.1-mini,messages,0.533534
+retail,gpt-4.1-mini,tool calls,0.568538
+retail,gpt-4.1-mini,repeated calls,0.532297
+retail,gpt-4.1-mini,state changes,0.539758
+retail,gpt-4.1-mini,tokens,0.597392
+retail,gpt-4.1-mini,tool errors,0.524567
+retail,gpt-4.1-mini,transfer,0.485695
+retail,gpt-4.1-mini,last length,0.541292
+retail,gpt-4.1-mini,last apology,0.520794
+retail,gpt-4.1-mini,last call changes state,0.470253
+retail,o4-mini,messages,0.468845
+retail,o4-mini,tool calls,0.459222
+retail,o4-mini,repeated calls,0.519396
+retail,o4-mini,state changes,0.462602
+retail,o4-mini,tokens,0.545164
+retail,o4-mini,tool errors,0.540258
+retail,o4-mini,transfer,0.556161
+retail,o4-mini,last length,0.512006
+retail,o4-mini,last apology,0.513053
+retail,o4-mini,last call changes state,0.450739

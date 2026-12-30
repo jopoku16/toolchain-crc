@@ -1,0 +1,15 @@
+\begin{tabular}{lccccccccccc}
+\toprule
+ & \multicolumn{6}{c}{Change of agent (12 pairs)} & \multicolumn{4}{c}{Change of domain (8 cases)} & \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-11}
+ & \multicolumn{3}{c}{$\alpha=0.10$} & \multicolumn{3}{c}{$\alpha=0.20$} & \multicolumn{2}{c}{$\alpha=0.10$} & \multicolumn{2}{c}{$\alpha=0.20$} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Signals & Above & Fewer & Max. & Above & Fewer & Max. & Above & Max. & Above & Max. & AUC \\
+\midrule
+Raw signals & 5 & 2 & 0.303 & 2 & 0 & 0.316 & 1 & 0.209 & 1 & 0.425 & 0.545 \\
+Token count removed & 3 & 0 & 0.191 & 1 & 0 & 0.299 & 1 & 0.239 & 1 & 0.443 & 0.517 \\
+Token count scaled & 3 & 0 & 0.158 & 1 & 0 & 0.285 & 1 & 0.219 & 1 & 0.446 & 0.551 \\
+All signals scaled & 1 & 0 & 0.132 & 1 & 0 & 0.284 & 3 & 0.230 & 4 & 0.466 & 0.548 \\
+Random gate & 1 & 0 & 0.129 & 1 & 0 & 0.285 & 2 & 0.209 & 3 & 0.438 & -- \\
+\bottomrule
+\end{tabular}

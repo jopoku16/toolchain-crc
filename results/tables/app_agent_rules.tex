@@ -1,0 +1,18 @@
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{2}{c}{SCoRE, $\beta=0.20$} & \multicolumn{2}{c}{SCoRE, $\beta=0.30$} & \multicolumn{2}{c}{One run a task, $0.30$} & \multicolumn{2}{c}{Clopper--Pearson, $0.30$} & Mean prop. \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Agent & Acc. & Sel. & Acc. & Sel. & Acc. & Sel. & Acc. & Sel. & SCoRE $0.30$ \\
+\midrule
+\multicolumn{10}{l}{\emph{Airline}} \\
+claude-3-7-sonnet & 0.168 & 0.372 & 0.310 & 0.429 & 0.306 & 0.445 & 0.005 & 0.403 & 0.279 \\
+gpt-4.1 & 0.268 & 0.309 & 0.480 & 0.369 & 0.467 & 0.381 & 0.028 & 0.395 & 0.276 \\
+gpt-4.1-mini & 0.287 & 0.287 & 0.483 & 0.370 & 0.477 & 0.392 & 0.024 & 0.292 & 0.294 \\
+o4-mini & 0.166 & 0.371 & 0.416 & 0.392 & 0.451 & 0.402 & 0.008 & 0.405 & 0.259 \\
+\multicolumn{10}{l}{\emph{Retail}} \\
+claude-3-7-sonnet & 0.721 & 0.216 & 0.999 & 0.215 & 0.972 & 0.214 & 0.621 & 0.222 & 0.215 \\
+gpt-4.1 & 0.453 & 0.249 & 0.947 & 0.256 & 0.888 & 0.256 & 0.267 & 0.268 & 0.251 \\
+gpt-4.1-mini & 0.183 & 0.305 & 0.602 & 0.328 & 0.602 & 0.328 & 0.035 & 0.366 & 0.272 \\
+o4-mini & 0.418 & 0.247 & 0.905 & 0.281 & 0.827 & 0.279 & 0.184 & 0.267 & 0.271 \\
+\bottomrule
+\end{tabular}

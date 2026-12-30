@@ -1,0 +1,18 @@
+\begin{tabular}{lccccccccccc}
+\toprule
+ & & & \multicolumn{2}{c}{AUC} & \multicolumn{3}{c}{Acceptance, task gate} & \multicolumn{2}{c}{Task gate, whole run} & \multicolumn{2}{c}{Run gate, whole run} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+Agent & Base & ICC & Final & Whole & Rand. & Final & Whole & Joint & Sel. & Joint & Acc. \\
+\midrule
+\multicolumn{12}{l}{\emph{Airline}} \\
+claude-3-7-sonnet & 0.500 & 0.645 & 0.572 & 0.588 & 0.116 & 0.147 & 0.198 & 0.065 & 0.327 & 0.094 & 0.265 \\
+gpt-4.1 & 0.440 & 0.586 & 0.611 & 0.653 & 0.135 & 0.201 & 0.258 & 0.066 & 0.256 & 0.096 & 0.336 \\
+gpt-4.1-mini & 0.495 & 0.559 & 0.693 & 0.730 & 0.119 & 0.255 & 0.267 & 0.064 & 0.240 & 0.095 & 0.337 \\
+o4-mini & 0.410 & 0.565 & 0.502 & 0.568 & 0.146 & 0.098 & 0.180 & 0.064 & 0.352 & 0.095 & 0.275 \\
+\multicolumn{12}{l}{\emph{Retail}} \\
+claude-3-7-sonnet & 0.213 & 0.440 & 0.489 & 0.550 & 0.376 & 0.341 & 0.422 & 0.084 & 0.200 & 0.105 & 0.532 \\
+gpt-4.1 & 0.259 & 0.484 & 0.532 & 0.561 & 0.303 & 0.314 & 0.357 & 0.080 & 0.225 & 0.100 & 0.439 \\
+gpt-4.1-mini & 0.340 & 0.420 & 0.518 & 0.567 & 0.233 & 0.213 & 0.280 & 0.080 & 0.287 & 0.100 & 0.340 \\
+o4-mini & 0.285 & 0.408 & 0.520 & 0.595 & 0.276 & 0.282 & 0.380 & 0.083 & 0.219 & 0.102 & 0.446 \\
+\bottomrule
+\end{tabular}

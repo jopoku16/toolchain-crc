@@ -1,5 +1,0 @@
-method,post_shift_risk,intervention_rate,mean_n_eff
-final only,0.110833,0.767059,
-trajectory only,0.004167,0.870000,
-local no penalty,0.003333,0.881765,
-full ToolChain,0.001667,0.904118,715.7582503011882

@@ -1,8 +1,0 @@
-experiment,method,risk_mean,risk_se,intervention_mean,intervention_se
-RAG/tool stress test,ToolChain,0.004571,0.000618,0.838417,0.004330
-RAG/tool stress test,final-only,0.101714,0.004370,0.755458,0.007194
-RAG/tool stress test,prompt-only,0.051214,0.002233,0.796375,0.004660
-RAG/tool stress test,trajectory,0.005786,0.000699,0.803333,0.003934
-tool-chain simulation,ToolChain,0.019286,0.001280,0.684583,0.005928
-tool-chain simulation,final-only,0.110357,0.004484,0.575958,0.011161
-tool-chain simulation,trajectory,0.023929,0.001618,0.653042,0.006018

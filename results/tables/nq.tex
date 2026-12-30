@@ -1,0 +1,54 @@
+\begin{tabular}{lcccc}
+\toprule
+ & None & Stale index & Dropped words & Index growth \\
+\midrule
+\multicolumn{5}{l}{\emph{AUC for run failure}} \\
+Random & 0.501 & 0.499 & 0.497 & 0.499 \\
+Final only & 0.689 & 0.726 & 0.673 & 0.688 \\
+Retrieval only & 0.713 & 0.751 & 0.724 & 0.715 \\
+Noisy-or & 0.724 & 0.759 & 0.714 & 0.727 \\
+Maximum & 0.704 & 0.734 & 0.686 & 0.706 \\
+Pooled logistic & 0.728 & 0.757 & 0.716 & 0.725 \\
+Final only, final label & 0.687 & 0.721 & 0.667 & 0.686 \\
+\addlinespace
+\multicolumn{5}{l}{\emph{Joint rate (standard error by passage)}} \\
+Random & 0.100 (.001) & \textbf{0.108} (.001) & \textbf{0.111} (.001) & \textbf{0.107} (.001) \\
+Final only & 0.100 (.004) & 0.080 (.003) & \textbf{0.166} (.003) & \textbf{0.125} (.005) \\
+Retrieval only & 0.100 (.005) & 0.095 (.003) & 0.100 (.003) & 0.082 (.004) \\
+Noisy-or & 0.100 (.005) & 0.089 (.003) & \textbf{0.151} (.003) & 0.100 (.005) \\
+Maximum & 0.100 (.004) & 0.086 (.003) & \textbf{0.167} (.003) & \textbf{0.113} (.005) \\
+Pooled logistic & 0.100 (.005) & 0.095 (.003) & \textbf{0.142} (.003) & 0.092 (.004) \\
+Weighted noisy-or & 0.100 (.005) & 0.107 (.004) & \textbf{0.126} (.003) & 0.107 (.005) \\
+Recalibrated noisy-or & 0.097 (.004) & 0.099 (.003) & 0.100 (.003) & 0.098 (.004) \\
+Final only, final label & \textbf{0.118} (.005) & 0.097 (.004) & \textbf{0.189} (.004) & \textbf{0.139} (.005) \\
+High-probability noisy-or & 0.082 (.004) & 0.073 (.003) & \textbf{0.127} (.003) & 0.081 (.004) \\
+\addlinespace
+\multicolumn{5}{l}{\emph{Acceptance rate}} \\
+Random & 0.138 & 0.136 & 0.139 & 0.146 \\
+Final only & 0.190 & 0.146 & 0.253 & 0.228 \\
+Retrieval only & 0.192 & 0.170 & 0.174 & 0.162 \\
+Noisy-or & 0.203 & 0.168 & 0.245 & 0.204 \\
+Maximum & 0.198 & 0.159 & 0.259 & 0.220 \\
+Pooled logistic & 0.207 & 0.181 & 0.236 & 0.192 \\
+Weighted noisy-or & 0.201 & 0.196 & 0.209 & 0.216 \\
+Recalibrated noisy-or & 0.195 & 0.182 & 0.169 & 0.200 \\
+Final only, final label & 0.217 & 0.170 & 0.284 & 0.250 \\
+High-probability noisy-or & 0.170 & 0.141 & 0.210 & 0.171 \\
+\addlinespace
+\multicolumn{5}{l}{\emph{Selective failure rate}} \\
+Random & 0.729 & 0.792 & 0.795 & 0.731 \\
+Final only & 0.529 & 0.551 & 0.656 & 0.548 \\
+Retrieval only & 0.524 & 0.558 & 0.574 & 0.506 \\
+Noisy-or & 0.495 & 0.531 & 0.616 & 0.490 \\
+Maximum & 0.507 & 0.543 & 0.643 & 0.515 \\
+Pooled logistic & 0.485 & 0.528 & 0.601 & 0.477 \\
+Weighted noisy-or & 0.495 & 0.544 & 0.602 & 0.496 \\
+Recalibrated noisy-or & 0.497 & 0.541 & 0.590 & 0.493 \\
+Final only, final label & 0.543 & 0.571 & 0.665 & 0.558 \\
+High-probability noisy-or & 0.485 & 0.516 & 0.604 & 0.477 \\
+\midrule
+Run failure rate & 0.730 & 0.792 & 0.792 & 0.730 \\
+Retrieval failure rate & 0.515 & 0.628 & 0.629 & 0.515 \\
+Final failure rate & 0.681 & 0.744 & 0.750 & 0.680 \\
+\bottomrule
+\end{tabular}

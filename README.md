@@ -1,141 +1,48 @@
-# ToolChain-CRC
+# ToolChain-CRC: What Conformal Risk Control Does and Does Not Guarantee for Whole Agent Runs
 
-Code, figures, and manuscript source for:
+ToolChain-CRC names the use of published split conformal risk control with a whole agent run as the unit. It is not a new algorithm.
 
-**ToolChain-CRC: Conformal Risk Control for Agentic AI Under Retrieval and Tool-Use Drift**
+This is the code for the revised article of that title (Opoku and Banahene), which replaces version 1 of arXiv:2606.18467. Version 1 used different code, which stays in the history of this repository. The data files are not included. First put them in place as described under "Data" below. One command then rebuilds every table, figure and in-text number:
 
-## Overview
+    pip install -r requirements.txt
+    python run_all.py
 
-Modern AI systems increasingly act as agents. They retrieve documents, call tools, write code, query APIs, revise answers, and make multi-step decisions. A single final answer can fail because of any step in the chain: bad retrieval, wrong tool output, unsupported synthesis, unsafe action, or overconfident final response.
+Python 3.13 was used. The full run takes about 40 minutes on 7 worker processes, plus about 8 for the task checks of study C. `python run_all.py --report` rebuilds tables and figures from `results/raw` without running the experiments. The folder `results/raw` is not included, because of its size. A full run creates it, and `--report`, `--scaling`, `--checks` and `--identity` need it. `python run_all.py --scaling` runs only the exploratory analysis of study C with signals scaled within each agent or domain (about 3 minutes) and then rebuilds the tables. `python run_all.py --checks` runs only the two exploratory task checks of study C (about 8 minutes) and then rebuilds the tables. `python run_all.py --identity` runs only the numerical check of the hidden-shift identity (under a minute) and then rebuilds the tables. Rebuilding the tables takes about 3 minutes.
 
-This paper develops a statistical calibration layer for such systems. The goal is to control risk over the whole agent trajectory, not only over a single prompt-response pair.
+| Path | Content |
+|---|---|
+| `run_all.py` | entry point |
+| `scripts/core.py` | logistic fits, split CRC threshold, weighted rule, metrics, paired decisions |
+| `scripts/rules.py` | high-probability gate, task-level gates, SCoRE, Clopper-Pearson, adapted SCRC-I |
+| `scripts/study_a.py` | simulated three-step runs and the two sweeps |
+| `scripts/study_a2.py` | law given the calibration sample, selective rules, label budget |
+| `scripts/study_a3.py` | exploratory: operating points, best gate on the signals, two deployments with identical signals |
+| `scripts/study_a4.py` | exploratory: counting check of the hidden-shift identity (Amendment 5) |
+| `scripts/study_b.py` | rule-based TF-IDF retrieval pipeline on SQuAD and Natural Questions text |
+| `scripts/study_c.py` | recorded agent runs of tau2-bench, and the exploratory scaling analysis |
+| `scripts/study_c2.py` | exploratory: joint task bootstrap, and changes of agent on the retail tasks left unchanged by version 1.0.0 of the benchmark |
+| `scripts/report.py`, `report2.py`, `report3.py`, `report4.py`, `report5.py`, `report6.py`, `report7.py`, `report8.py` | CSV files, LaTeX tables, `results/numbers.tex`, figures (`report7.py` draws Figure 1 of the article; `report8.py` computes the numbers of the statements added in Amendment 6: runs clustered in tasks, unlabelled runs under label shift, breakdown share) |
+| `scripts/check_rules.py` | checks of the rules and generators (separate debugging seeds) |
+| `results/` | CSV summaries, LaTeX tables and `numbers.tex`, the in-text numbers |
+| `checksums/` | SHA-256 checksums of the Natural Questions and tau2-bench files |
 
-## Reproducing results
+No language model is called. Study C reads logs that others recorded.
 
-Install dependencies:
+## Signals and labels in study C
 
-```bash
-pip install -r requirements.txt
-```
+Scores read the agent's messages and the replies of its tools only: role, agent text, names and arguments of tool calls, error flags of tool replies, and generated-token counts. They do not read the reward or any part of its record, the task description, the reference actions, the reason for stopping, the cost, or the simulated customer's messages. The label is `reward < 1` as stored by the benchmark. It is a result of the benchmark's checking program and not a human audit. The logs date from June 2025. The benchmark later corrected more than 75 tasks (27 in airline and 26 in retail by the notes to version 1.0.0), so some labels are likely to be wrong. The retail task file of version 1.0.0 is used only to find the tasks that did not change. It gives no signal and no label.
 
-Run the core simulation:
+## Data
 
-```bash
-python scripts/run_first_simulation.py
-```
+Create a folder `data` next to `run_all.py` and save the files under these names.
 
-This creates:
+| Folder | Files | Source | Licence |
+|---|---|---|---|
+| `data/squad` | `dev-v1.1.json` | SQuAD 1.1 development set (Rajpurkar et al., 2016) | CC BY-SA 4.0 |
+| `data/nq` | `NaturalQuestionsShort.dev.jsonl.gz` | Natural Questions development file of the MRQA 2019 shared task (Kwiatkowski et al., 2019; Fisch et al., 2019) | CC BY-SA 3.0 |
+| `data/tau2` | the eight result files listed in `checksums/tau2/SHA256SUMS` | tau2-bench repository, airline and retail (Barres et al., 2025) | MIT |
+| `data/tau2` | `retail_tasks_v1.0.0.json` | the file `data/tau2/domains/retail/tasks.json` of the tau2-bench repository at version 1.0.0 | MIT |
 
-- `figures/figure1_toolchain_crc_simulation.png`
-- `figures/figure2_toolchain_crc_architecture.png`
-- `results/first_simulation_summary.csv`
-- `results/first_simulation_timeseries.csv`
+`checksums/nq/SHA256SUMS` and `checksums/tau2/SHA256SUMS` hold checksums of the files we used. To check them, run `sha256sum -c` with the matching file from inside `data/nq` or `data/tau2`.
 
-For the benchmark-style RAG/tool-use stress test, run:
-
-```bash
-python scripts/run_rag_tool_benchmark.py
-```
-
-This creates:
-
-- `figures/figure3_rag_tool_benchmark.png`
-- `results/rag_tool_benchmark_summary.csv`
-- `results/rag_tool_benchmark_timeseries.csv`
-
-For the public SQuAD-derived RAG support experiment, run:
-
-```bash
-python scripts/run_public_rag_support_experiment.py
-```
-
-This downloads the public SQuAD development file and creates:
-
-- `figures/figure4_public_rag_support.png`
-- `results/public_rag_support_summary.csv`
-- `results/public_rag_support_timeseries.csv`
-
-For the public baseline comparison, run:
-
-```bash
-python scripts/run_public_baseline_comparison.py
-```
-
-This creates:
-
-- `figures/figure8_public_baseline_comparison.png`
-- `results/public_baseline_comparison_summary.csv`
-
-For the API-free agentic QA case study, run:
-
-```bash
-python scripts/run_agentic_qa_case_study.py
-```
-
-This creates:
-
-- `figures/figure6_agentic_qa_case_study.png`
-- `results/agentic_qa_case_study_summary.csv`
-- `results/agentic_qa_case_study_timeseries.csv`
-
-For the multi-seed robustness study, run:
-
-```bash
-python scripts/run_multiseed_robustness.py
-```
-
-This creates:
-
-- `figures/figure5_multiseed_robustness.png`
-- `results/multiseed_robustness_summary.csv`
-- `results/multiseed_robustness_raw.csv`
-
-For the target-risk sensitivity study, run:
-
-```bash
-python scripts/run_alpha_sensitivity.py
-```
-
-This creates:
-
-- `figures/figure7_alpha_sensitivity.png`
-- `results/alpha_sensitivity_summary.csv`
-
-For the component ablation, run:
-
-```bash
-python scripts/run_component_ablation.py
-```
-
-This creates:
-
-- `figures/figure9_component_ablation.png`
-- `results/component_ablation_summary.csv`
-
-For the drift-margin audit, run:
-
-```bash
-python scripts/run_drift_margin_audit.py
-```
-
-This creates:
-
-- `figures/figure10_drift_margin_audit.png`
-- `results/drift_margin_audit_summary.csv`
-- `results/drift_margin_audit_timeseries.csv`
-
-For the live RAG/tool-use agent benchmark, run:
-
-```bash
-python scripts/run_live_agent_rag_tool_benchmark.py
-```
-
-This creates:
-
-- `figures/figure11_live_agent_rag_tool_benchmark.png`
-- `results/live_agent_rag_tool_benchmark_summary.csv`
-- `results/live_agent_rag_tool_benchmark_timeseries.csv`
-
-## License
-
-MIT
+The design of the studies and its six dated amendments are available from the authors. Script comments that name an amendment refer to that record.
